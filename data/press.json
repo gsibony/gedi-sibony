@@ -1,10 +1,22 @@
 {
   "items": [
     {
-      "title": "Essay or Review Title",
-      "publication": "Magazine",
-      "date": "2024-05-01",
-      "link": ""
+      "year": 2024,
+      "citation": "Solomon, Deborah. \u201cStars and Stripes and Variations, Too.\u201d",
+      "publication": "The New York Times",
+      "date": "October 11: C8"
+    },
+    {
+      "year": 2023,
+      "citation": "Meyer, James. \u201cTop Ten: James Meyer.\u201d",
+      "publication": "Artforum",
+      "date": "December: 112\u201313"
+    },
+    {
+      "year": 2022,
+      "citation": "Scott, Andrea. \u201cThe Year in Art.\u201d",
+      "publication": "The New Yorker",
+      "date": "December 24: Web"
     }
   ]
 }

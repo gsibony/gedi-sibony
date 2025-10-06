@@ -1,12 +1,13 @@
 local_backend: true
 backend:
   name: github
-  repo: your-github-username/your-repo-name   # ← set this
+  repo: gsibony/gedi-sibony
   branch: main
-  base_url: https://api.github.com
 
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
+
+publish_mode: editorial_workflow
 
 collections:
   - name: "bio"
@@ -51,7 +52,7 @@ collections:
             field: {label: "Image", name: "image", widget: "image"}
 
   - name: "publications"
-    label: "Publications"
+    label: "Monographs & Catalogues"
     files:
       - name: "publications"
         label: "Publications List"
@@ -61,12 +62,14 @@ collections:
             name: "items"
             widget: "list"
             fields:
+              - {label: "Year", name: "year", widget: "number"}
               - {label: "Title", name: "title", widget: "string"}
-              - {label: "Publisher", name: "publisher", widget: "string"}
-              - {label: "Year", name: "year", widget: "number", required: false}
+              - {label: "City", name: "city", widget: "string", required: false}
+              - {label: "Publisher", name: "publisher", widget: "string", required: false}
+              - {label: "Notes", name: "notes", widget: "string", required: false}
 
   - name: "press"
-    label: "Press / Writing"
+    label: "Selected Articles"
     files:
       - name: "press"
         label: "Press Items"
@@ -76,7 +79,35 @@ collections:
             name: "items"
             widget: "list"
             fields:
-              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Year", name: "year", widget: "number"}
+              - {label: "Citation", name: "citation", widget: "string"}
               - {label: "Publication", name: "publication", widget: "string", required: false}
               - {label: "Date", name: "date", widget: "string", required: false}
               - {label: "Link", name: "link", widget: "string", required: false}
+
+  - name: "awards"
+    label: "Awards & Residencies"
+    files:
+      - name: "awards"
+        label: "Awards"
+        file: "data/awards.json"
+        fields:
+          - label: "Items"
+            name: "items"
+            widget: "list"
+            fields:
+              - {label: "Year", name: "year", widget: "number", required: false}
+              - {label: "Title", name: "title", widget: "string"}
+
+  - name: "public_collections"
+    label: "Selected Public Collections"
+    files:
+      - name: "public_collections"
+        label: "Collections"
+        file: "data/public_collections.json"
+        fields:
+          - label: "Items"
+            name: "items"
+            widget: "list"
+            fields:
+              - {label: "Name", name: "name", widget: "string"}

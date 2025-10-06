@@ -1,9 +1,35 @@
 {
   "items": [
     {
-      "title": "Publication Title",
-      "publisher": "Publisher",
-      "year": 2024
+      "year": 2023,
+      "title": "All These Hands Are Made of Crumbs",
+      "city": "New York",
+      "publisher": "Greene Naftali and Gregory R. Miller & Co."
+    },
+    {
+      "year": 2019,
+      "title": "Artists on Bruce Nauman",
+      "city": "New York",
+      "publisher": "Dia Art Foundation"
+    },
+    {
+      "year": 2017,
+      "title": "Das unbekannte Meisterwerk / The Unknown Masterpiece",
+      "city": "Vienna",
+      "publisher": "Galerie Meyer Kainer"
+    },
+    {
+      "year": 2016,
+      "title": "Good Dreams, Bad Dreams \u2014 American Mythologies",
+      "city": "Beirut",
+      "publisher": "A\u00efshti Foundation, Skira",
+      "notes": "exh. cat."
+    },
+    {
+      "year": 2016,
+      "title": "Art House: The Collaboration of Chara Schreyer and Gary Hutton",
+      "city": "New York",
+      "publisher": "Assouline Publishing"
     }
   ]
 }

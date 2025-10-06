@@ -74,6 +74,12 @@
     },
     {
       "year": 2014,
+      "title": "Greene Naftali",
+      "venue": "Greene Naftali",
+      "city": "New York"
+    },
+    {
+      "year": 2014,
       "title": "55 Years",
       "venue": "Douglas Hyde Gallery, Trinity College",
       "city": "Dublin"
@@ -137,6 +143,48 @@
       "title": "Galleria Zero",
       "venue": "Galleria Zero",
       "city": "Milan"
+    },
+    {
+      "year": 2007,
+      "title": "If Surrounded by Foxes",
+      "venue": "Kunsthalle St. Gallen; FRAC Champagne-Ardenne",
+      "city": "St. Gallen, Switzerland; Reims, France"
+    },
+    {
+      "year": 2007,
+      "title": "The Science of Imaginary Solutions",
+      "venue": "Midway Contemporary Art",
+      "city": "Minneapolis"
+    },
+    {
+      "year": 2006,
+      "title": "Galerie Art:Concept",
+      "venue": "Art:Concept",
+      "city": "Paris"
+    },
+    {
+      "year": 2006,
+      "title": "Art Unlimited",
+      "venue": "Art 37 Basel",
+      "city": "Basel, Switzerland"
+    },
+    {
+      "year": 2005,
+      "title": "The Wrong Gallery",
+      "venue": "The Wrong Gallery",
+      "city": "New York"
+    },
+    {
+      "year": 2005,
+      "title": "Some Places Exist",
+      "venue": "Gimpel Fils",
+      "city": "London"
+    },
+    {
+      "year": 2004,
+      "title": "The Qualities Depend Upon Other Qualities",
+      "venue": "CANADA",
+      "city": "New York"
     }
   ],
   "group": [
@@ -202,7 +250,7 @@
     },
     {
       "year": 2020,
-      "title": "Arrangement in Gray",
+      "title": "Greene Naftali at Galerie Chantal Crousel: \u201cArrangement in Gray\u201d",
       "venue": "Galerie Chantal Crousel",
       "city": "Paris"
     },
@@ -220,9 +268,27 @@
     },
     {
       "year": 2018,
+      "title": "The Surface of the East Coast \u2013 Visible Reality",
+      "venue": "Emmanuel Barbault Gallery",
+      "city": "New York"
+    },
+    {
+      "year": 2018,
+      "title": "Phantom LIM",
+      "venue": "Torrance Art Museum",
+      "city": "Torrance, California"
+    },
+    {
+      "year": 2018,
       "title": "The Way Things Go",
       "venue": "Walker Art Center",
       "city": "Minneapolis"
+    },
+    {
+      "year": 2018,
+      "title": "Studio Visit: Selected Gifts from Agnes Gund",
+      "venue": "The Museum of Modern Art",
+      "city": "New York"
     },
     {
       "year": 2017,
@@ -231,10 +297,52 @@
       "city": "Nice"
     },
     {
+      "year": 2017,
+      "title": "Collection Exhibition",
+      "venue": "Carnegie Museum of Art",
+      "city": "Pittsburgh"
+    },
+    {
+      "year": 2016,
+      "title": "Gedi Sibony and Roe Ethridge",
+      "venue": "UNITED ARTISTS, Ltd.",
+      "city": "Marfa, Texas"
+    },
+    {
       "year": 2016,
       "title": "Good Dreams, Bad Dreams \u2013 American Mythologies",
       "venue": "A\u00efshti Foundation",
       "city": "Beirut"
+    },
+    {
+      "year": 2016,
+      "title": "\u201cWhat Are We Gonna Paint?\u201d",
+      "venue": "Annet Gelink Gallery",
+      "city": "Amsterdam"
+    },
+    {
+      "year": 2016,
+      "title": "White Columns Benefit",
+      "venue": "White Columns",
+      "city": "New York"
+    },
+    {
+      "year": 2016,
+      "title": "Collection Exhibition",
+      "venue": "The Palm Springs Art Museum",
+      "city": "Palm Springs, California"
+    },
+    {
+      "year": 2016,
+      "title": "Ellipsis",
+      "venue": "Pulitzer Arts Foundation",
+      "city": "St. Louis"
+    },
+    {
+      "year": 2016,
+      "title": "Home Improvements",
+      "venue": "Fraenkel Lab",
+      "city": "San Francisco"
     },
     {
       "year": 2015,
@@ -243,10 +351,76 @@
       "city": "Long Island City, New York"
     },
     {
+      "year": 2015,
+      "title": "Consequences",
+      "venue": "Fondazione Giuliani",
+      "city": "Rome"
+    },
+    {
+      "year": 2015,
+      "title": "The Art of Our Time",
+      "venue": "Museum of Contemporary Art Los Angeles",
+      "city": "Los Angeles"
+    },
+    {
+      "year": 2015,
+      "title": "The Unknown Masterpiece",
+      "venue": "Galerie Meyer Kainer",
+      "city": "Vienna"
+    },
+    {
+      "year": 2015,
+      "title": "All the World\u2019s Futures, 56th Venice Biennale",
+      "venue": "Giardini/Arsenale",
+      "city": "Venice"
+    },
+    {
+      "year": 2015,
+      "title": "Works on Paper",
+      "venue": "Greene Naftali",
+      "city": "New York"
+    },
+    {
+      "year": 2015,
+      "title": "Jenny Monick Gedi Sibony",
+      "venue": "Reserve Ames",
+      "city": "Los Angeles"
+    },
+    {
+      "year": 2015,
+      "title": "Call and Response",
+      "venue": "Gavin Brown\u2019s Enterprise",
+      "city": "New York"
+    },
+    {
       "year": 2014,
       "title": "Collection exhibition",
       "venue": "Baltimore Museum of Art",
       "city": "Baltimore"
+    },
+    {
+      "year": 2014,
+      "title": "Danjuma Collection: One Man's Trash (Is Another Man's Treasure)",
+      "venue": "Danjuma Collection",
+      "city": "London"
+    },
+    {
+      "year": 2014,
+      "title": "First the Pleasure, Then the Thesis",
+      "venue": "Clint Roenisch",
+      "city": "Toronto"
+    },
+    {
+      "year": 2014,
+      "title": "The Husk",
+      "venue": "Untitled Gallery",
+      "city": "New York"
+    },
+    {
+      "year": 2014,
+      "title": "20 Years Galerie Neu",
+      "venue": "Galerie Neu",
+      "city": "Berlin"
     },
     {
       "year": 2013,
@@ -255,18 +429,470 @@
       "city": "Paris"
     },
     {
+      "year": 2013,
+      "title": "Landpartie",
+      "venue": "Boltensternraum Baden",
+      "city": "Baden, Germany"
+    },
+    {
+      "year": 2013,
+      "title": "Chat Jet \u2013 Painting <Beyond> The Medium",
+      "venue": "K\u00fcnstlerhaus Graz",
+      "city": "Graz, Austria"
+    },
+    {
+      "year": 2013,
+      "title": "The Ecstasy of the Newness of the Image (or the Communicability of an Unusual One)",
+      "venue": "Hessel Museum of Art, CCS Bard",
+      "city": "Annandale-on-Hudson, NY"
+    },
+    {
+      "year": 2013,
+      "title": "Memories: Some Favorite Objects",
+      "venue": "Cincinnati Art Museum",
+      "city": "Cincinnati"
+    },
+    {
+      "year": 2013,
+      "title": "Grey Pop",
+      "venue": "Queens Nails Gallery",
+      "city": "San Francisco"
+    },
+    {
       "year": 2012,
       "title": "People have the power",
       "venue": "Galleria Zero",
       "city": "Milan"
+    },
+    {
+      "year": 2012,
+      "title": "Interruption: a break in the continuity of the interstitial",
+      "venue": "Michael Kohn Gallery",
+      "city": "Los Angeles"
+    },
+    {
+      "year": 2012,
+      "title": "Comrades of Time",
+      "venue": "PROJECT SPACE TILBURG",
+      "city": "Tilburg, Netherlands"
+    },
+    {
+      "year": 2012,
+      "title": "Everyday Abstract\u2014Abstract Everyday",
+      "venue": "James Cohan Gallery",
+      "city": "New York"
+    },
+    {
+      "year": 2012,
+      "title": "Steel Life",
+      "venue": "Michael Benevento",
+      "city": "Los Angeles"
+    },
+    {
+      "year": 2012,
+      "title": "Collaborations & Interventions",
+      "venue": "CCA Kunsthalle Andratx",
+      "city": "Mallorca"
+    },
+    {
+      "year": 2012,
+      "title": "To Be With Art Is All We Ask",
+      "venue": "Astrup Fearnley Museet",
+      "city": "Oslo"
+    },
+    {
+      "year": 2011,
+      "title": "Common Love. Aesthetics of Becoming",
+      "venue": "Miriam and Ira D. Wallach Art Gallery, Columbia University",
+      "city": "New York"
+    },
+    {
+      "year": 2011,
+      "title": "Pour un Art Pauvre",
+      "venue": "Carr\u00e9 d\u2019Art",
+      "city": "N\u00eemes, France"
+    },
+    {
+      "year": 2011,
+      "title": "About Painting",
+      "venue": "Art Berlin Contemporary",
+      "city": "Berlin"
+    },
+    {
+      "year": 2011,
+      "title": "Universes in Universe",
+      "venue": "Astrup Fearnley Museum, S\u00e3o Paulo Biennial",
+      "city": "S\u00e3o Paulo"
+    },
+    {
+      "year": 2011,
+      "title": "the language of less (then & now)",
+      "venue": "Museum of Contemporary Art",
+      "city": "Chicago"
+    },
+    {
+      "year": 2011,
+      "title": "Absentee Landlord",
+      "venue": "Walker Art Center",
+      "city": "Minneapolis"
+    },
+    {
+      "year": 2011,
+      "title": "Surface/Tension: Kitty Kraus, Dan Shaw-Town and Gedi Sibony",
+      "venue": "Lisson Gallery",
+      "city": "London"
+    },
+    {
+      "year": 2011,
+      "title": "All of this and nothing",
+      "venue": "Hammer Museum",
+      "city": "Los Angeles"
+    },
+    {
+      "year": 2010,
+      "title": "Laocoon II",
+      "venue": "Contemporary Concerns",
+      "city": "Vienna"
+    },
+    {
+      "year": 2010,
+      "title": "The More Things Change",
+      "venue": "SFMOMA",
+      "city": "San Francisco"
+    },
+    {
+      "year": 2010,
+      "title": "Contemporary Art from the Collection",
+      "venue": "The Museum of Modern Art",
+      "city": "New York"
+    },
+    {
+      "year": 2010,
+      "title": "At Home/Not At Home",
+      "venue": "CCS Bard Hessel Museum of Art",
+      "city": "Annandale-on-Hudson, NY"
+    },
+    {
+      "year": 2010,
+      "title": "6th Berlin Biennial for Contemporary Art",
+      "venue": "KW Institute for Contemporary Art",
+      "city": "Berlin"
+    },
+    {
+      "year": 2010,
+      "title": "Mutiny Seemed a Probability",
+      "venue": "Fondazione Giuliani per l\u2019arte contemporanea",
+      "city": "Rome"
+    },
+    {
+      "year": 2010,
+      "title": "The Mass Ornament",
+      "venue": "Gladstone Gallery",
+      "city": "New York"
+    },
+    {
+      "year": 2010,
+      "title": "Group show",
+      "venue": "RENTAL Gallery",
+      "city": "New York"
+    },
+    {
+      "year": 2010,
+      "title": "Bagna Cauda",
+      "venue": "Galerie Art:Concept",
+      "city": "Paris"
+    },
+    {
+      "year": 2010,
+      "title": "\\ (LEAN)",
+      "venue": "Nicole Klagsbrun Gallery",
+      "city": "New York"
+    },
+    {
+      "year": 2010,
+      "title": "Abstract Resistance",
+      "venue": "Walker Art Center",
+      "city": "Minneapolis"
+    },
+    {
+      "year": 2009,
+      "title": "The Secret Life of Objects",
+      "venue": "Midway Contemporary Art",
+      "city": "Minneapolis"
+    },
+    {
+      "year": 2009,
+      "title": "Abstract America: New Painting and Sculpture",
+      "venue": "Saatchi Gallery",
+      "city": "London"
+    },
+    {
+      "year": 2009,
+      "title": "The Actuality of The Idea",
+      "venue": "Stuart Shave/Modern Art",
+      "city": "London"
+    },
+    {
+      "year": 2009,
+      "title": "Beginnings Middles and Ends with Matthew Higgs",
+      "venue": "Gabriele Senn Galerie",
+      "city": "Vienna"
+    },
+    {
+      "year": 2009,
+      "title": "Carpet and Friends",
+      "venue": "Mehringdamm 72",
+      "city": "Berlin"
+    },
+    {
+      "year": 2009,
+      "title": "Our Mirage",
+      "venue": "Art:Concept",
+      "city": "Paris"
+    },
+    {
+      "year": 2008,
+      "title": "Works on Paper & Ricci Albenda",
+      "venue": "Greene Naftali",
+      "city": "New York"
+    },
+    {
+      "year": 2008,
+      "title": "Almine Rech Gallery",
+      "venue": "Almine Rech Gallery",
+      "city": "Brussels"
+    },
+    {
+      "year": 2008,
+      "title": "Galerie Catherine Bastide and D\u00e9pendance",
+      "venue": "Brussels",
+      "city": "Brussels"
+    },
+    {
+      "year": 2008,
+      "title": "The Art of the Real: Mark Vanmoerkerke Collection",
+      "venue": "Kunstmuseum aan zee",
+      "city": "Oostende, Belgium"
+    },
+    {
+      "year": 2008,
+      "title": "Art TLV/Tel-Aviv, Biennale",
+      "venue": "Tel Aviv",
+      "city": "Israel"
+    },
+    {
+      "year": 2008,
+      "title": "Now You See It",
+      "venue": "Aspen Art Museum",
+      "city": "Aspen, CO"
+    },
+    {
+      "year": 2008,
+      "title": "Legend",
+      "venue": "Centre artistique et culturel",
+      "city": "Chamarande"
+    },
+    {
+      "year": 2007,
+      "title": "Genesis I\u2019m Sorry",
+      "venue": "Greene Naftali",
+      "city": "New York"
+    },
+    {
+      "year": 2007,
+      "title": "Unmonumental",
+      "venue": "The New Museum of Contemporary Art",
+      "city": "New York"
+    },
+    {
+      "year": 2007,
+      "title": "About the possibilities of a sculpture",
+      "venue": "Gallery Reinhard Hauff",
+      "city": "Stuttgart"
+    },
+    {
+      "year": 2007,
+      "title": "You Will be re-materialized through your secrets",
+      "venue": "Michael Benevento/Orange Group",
+      "city": "Los Angeles"
+    },
+    {
+      "year": 2006,
+      "title": "The Fortitude and Subtlety Of",
+      "venue": "Rowley Kennerk",
+      "city": "Chicago"
+    },
+    {
+      "year": 2006,
+      "title": "A Broken Arm",
+      "venue": "303 Gallery",
+      "city": "New York"
+    },
+    {
+      "year": 2006,
+      "title": "Fundst\u00fccke und Transit",
+      "venue": "Johnen+Sch\u00f6ttle",
+      "city": "Cologne"
+    },
+    {
+      "year": 2006,
+      "title": "Gedi Sibony / Josh Smith",
+      "venue": "Harris Lieberman",
+      "city": "New York"
+    },
+    {
+      "year": 2006,
+      "title": "Day for Night, Whitney Biennial 2006",
+      "venue": "Whitney Museum of American Art",
+      "city": "New York"
+    },
+    {
+      "year": 2006,
+      "title": "Delete/How to Make a Perfect Ghost",
+      "venue": "Anton Kern Gallery",
+      "city": "New York"
+    },
+    {
+      "year": 2006,
+      "title": "Awards Show",
+      "venue": "American Academy of Arts and Letters",
+      "city": "New York"
+    },
+    {
+      "year": 2006,
+      "title": "Three Cities",
+      "venue": "Anna Catharina Gebbers",
+      "city": "Berlin"
+    },
+    {
+      "year": 2006,
+      "title": "Poetry from the Backyard",
+      "venue": "Art:Concept",
+      "city": "Paris"
+    },
+    {
+      "year": 2005,
+      "title": "Make It Now",
+      "venue": "The Sculpture Center",
+      "city": "Long Island City, New York"
+    },
+    {
+      "year": 2005,
+      "title": "Greater New York 2005",
+      "venue": "PS1",
+      "city": "Long Island City, New York"
+    },
+    {
+      "year": 2005,
+      "title": "Jack",
+      "venue": "Cuchifritos",
+      "city": "New York"
+    },
+    {
+      "year": 2005,
+      "title": "Greener Pastures",
+      "venue": "Contemporary Art, Toronto",
+      "city": "Toronto"
+    },
+    {
+      "year": 2005,
+      "title": "Walls 'n Things",
+      "venue": "Nicole Klagsbrun Gallery",
+      "city": "New York"
+    },
+    {
+      "year": 2004,
+      "title": "Floorplay",
+      "venue": "The Brooklyn War Memorial",
+      "city": "Brooklyn, New York"
+    },
+    {
+      "year": 2004,
+      "title": "Slouching Towards Bethlehem",
+      "venue": "The Project",
+      "city": "New York"
+    },
+    {
+      "year": 2004,
+      "title": "Summer Selections",
+      "venue": "The Drawing Center",
+      "city": "New York"
+    },
+    {
+      "year": 2004,
+      "title": "Colony",
+      "venue": "Hudson Clearing",
+      "city": "New York"
+    },
+    {
+      "year": 2003,
+      "title": "Breaking Ground",
+      "venue": "White Columns",
+      "city": "New York"
+    },
+    {
+      "year": 2003,
+      "title": "One Fine Day",
+      "venue": "Block Gallery",
+      "city": "Sydney"
+    },
+    {
+      "year": 2003,
+      "title": "Druid Superconductor",
+      "venue": "Space 101",
+      "city": "Brooklyn, New York"
+    },
+    {
+      "year": 2002,
+      "title": "Linger",
+      "venue": "Artemis Greenberg Van Doren",
+      "city": "New York"
+    },
+    {
+      "year": 2002,
+      "title": "With(in)",
+      "venue": "Art in General",
+      "city": "New York"
+    },
+    {
+      "year": 2002,
+      "title": "View",
+      "venue": "Socrates Sculpture Park",
+      "city": "Long Island City, New York"
+    },
+    {
+      "year": 2002,
+      "title": "Tuckernuck",
+      "venue": "CANADA",
+      "city": "New York"
+    },
+    {
+      "year": 2002,
+      "title": "Silent Takeover",
+      "venue": "Staedtische Galerie",
+      "city": "Baden, Switzerland"
+    },
+    {
+      "year": 2001,
+      "title": "Strangers/Etrangers, PS1 Studio Program Exhibition",
+      "venue": "The Clocktower Gallery",
+      "city": "New York"
+    },
+    {
+      "year": 1999,
+      "title": "Wight Biennial",
+      "venue": "The New Wight Gallery, UCLA",
+      "city": "Los Angeles"
     }
   ],
   "solo_rotator": [
     "images/exhibitions/solo-01.jpg",
-    "images/exhibitions/solo-02.jpg"
+    "images/exhibitions/solo-02.jpg",
+    "images/exhibitions/solo-03.jpg"
   ],
   "group_rotator": [
     "images/exhibitions/group-01.jpg",
-    "images/exhibitions/group-02.jpg"
+    "images/exhibitions/group-02.jpg",
+    "images/exhibitions/group-03.jpg"
   ]
 }
