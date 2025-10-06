@@ -1,24 +1,264 @@
 {
   "solo": [
     {
-      "year": 2025,
-      "title": "Title of Solo Exhibition",
-      "venue": "Greene Naftali",
+      "year": 2023,
+      "title": "The Second Sister",
+      "venue": "Gems",
       "city": "New York"
     },
     {
       "year": 2023,
-      "title": "Another Solo",
+      "title": "Another Word For Life",
+      "venue": "Carl Kosty\u00e1l",
+      "city": "Milan"
+    },
+    {
+      "year": 2023,
+      "title": "I Was Like Wait",
+      "venue": "Greene Naftali",
+      "city": "New York"
+    },
+    {
+      "year": 2022,
+      "title": "Choir As It\u2019s Kept",
       "venue": "Mister Fahrenheit",
       "city": "New York"
+    },
+    {
+      "year": 2022,
+      "title": "Interactions and Sensations, Relations and Units, Elements and Functions",
+      "venue": "Sydney Gallery",
+      "city": "Sydney"
+    },
+    {
+      "year": 2020,
+      "title": "The Terrace Theater",
+      "venue": "Greene Naftali",
+      "city": "New York"
+    },
+    {
+      "year": 2018,
+      "title": "The King and The Corpse",
+      "venue": "Greene Naftali",
+      "city": "New York"
+    },
+    {
+      "year": 2017,
+      "title": "Lemons and Grapefruit",
+      "venue": "Gladstone Gallery",
+      "city": "Brussels"
+    },
+    {
+      "year": 2017,
+      "title": "Galerie Meyer Kainer",
+      "venue": "Meyer Kainer",
+      "city": "Vienna"
+    },
+    {
+      "year": 2016,
+      "title": "Solo presentation",
+      "venue": "Paramount Ranch 3, Reserve Ames",
+      "city": "Los Angeles"
+    },
+    {
+      "year": 2016,
+      "title": "Solo presentation",
+      "venue": "MiArt",
+      "city": "Milan"
+    },
+    {
+      "year": 2015,
+      "title": "Galerie Neu",
+      "venue": "Galerie Neu",
+      "city": "Berlin"
+    },
+    {
+      "year": 2014,
+      "title": "55 Years",
+      "venue": "Douglas Hyde Gallery, Trinity College",
+      "city": "Dublin"
+    },
+    {
+      "year": 2013,
+      "title": "Gladstone Gallery",
+      "venue": "Gladstone Gallery",
+      "city": "Brussels"
+    },
+    {
+      "year": 2013,
+      "title": "Greene Naftali",
+      "venue": "Greene Naftali",
+      "city": "New York"
+    },
+    {
+      "year": 2012,
+      "title": "Twirling So Much",
+      "venue": "Carl Kostyal",
+      "city": "London"
+    },
+    {
+      "year": 2012,
+      "title": "As Told By Eons",
+      "venue": "Galerie Meyer Kainer",
+      "city": "Vienna"
+    },
+    {
+      "year": 2011,
+      "title": "Culturgest",
+      "venue": "Culturgest",
+      "city": "Lisbon"
+    },
+    {
+      "year": 2010,
+      "title": "Greene Naftali",
+      "venue": "Greene Naftali",
+      "city": "New York"
+    },
+    {
+      "year": 2009,
+      "title": "My Arms Are Tied Behind My Other Arms",
+      "venue": "Contemporary Art Museum",
+      "city": "St. Louis"
+    },
+    {
+      "year": 2008,
+      "title": "Galerie Neu",
+      "venue": "Galerie Neu",
+      "city": "Berlin"
+    },
+    {
+      "year": 2008,
+      "title": "Greene Naftali",
+      "venue": "Greene Naftali",
+      "city": "New York"
+    },
+    {
+      "year": 2008,
+      "title": "Galleria Zero",
+      "venue": "Galleria Zero",
+      "city": "Milan"
     }
   ],
   "group": [
     {
       "year": 2024,
-      "title": "Group Show Title",
-      "venue": "Institution",
-      "city": "City"
+      "title": "Flags",
+      "venue": "Paula Cooper",
+      "city": "New York"
+    },
+    {
+      "year": 2024,
+      "title": "Jessica Stockholder: Picture-Making and Assembling",
+      "venue": "Carnegie Museum of Art",
+      "city": "Pittsburgh"
+    },
+    {
+      "year": 2024,
+      "title": "Of Flesh and Air",
+      "venue": "Galer\u00eda Marta Cervera",
+      "city": "Madrid"
+    },
+    {
+      "year": 2023,
+      "title": "Before Tomorrow: Astrup Fearnley Museet 30 Years",
+      "venue": "Astrup Fearnley",
+      "city": "Oslo"
+    },
+    {
+      "year": 2022,
+      "title": "A Window is Also a Wall",
+      "venue": "Dunes",
+      "city": "Portland, Maine"
+    },
+    {
+      "year": 2022,
+      "title": "Sense of Place",
+      "venue": "Greene Naftali",
+      "city": "New York"
+    },
+    {
+      "year": 2021,
+      "title": "Tacet",
+      "venue": "Gems",
+      "city": "New York"
+    },
+    {
+      "year": 2021,
+      "title": "Greene Naftali East Hampton",
+      "venue": "Greene Naftali",
+      "city": "East Hampton"
+    },
+    {
+      "year": 2021,
+      "title": "Inaspettatamente",
+      "venue": "Cloud Seven",
+      "city": "Brussels"
+    },
+    {
+      "year": 2020,
+      "title": "Unfinished Business",
+      "venue": "Museum of Contemporary Art",
+      "city": "Chicago"
+    },
+    {
+      "year": 2020,
+      "title": "Arrangement in Gray",
+      "venue": "Galerie Chantal Crousel",
+      "city": "Paris"
+    },
+    {
+      "year": 2019,
+      "title": "Strategic Vandalism: The Legacy of Asger Jorn's Modification Paintings",
+      "venue": "Petzel",
+      "city": "New York"
+    },
+    {
+      "year": 2018,
+      "title": "Painting: Now & Forever, Part III",
+      "venue": "Greene Naftali and Matthew Marks",
+      "city": "New York"
+    },
+    {
+      "year": 2018,
+      "title": "The Way Things Go",
+      "venue": "Walker Art Center",
+      "city": "Minneapolis"
+    },
+    {
+      "year": 2017,
+      "title": "The Surface of the East Coast From Nice to New York",
+      "venue": "Le 109",
+      "city": "Nice"
+    },
+    {
+      "year": 2016,
+      "title": "Good Dreams, Bad Dreams \u2013 American Mythologies",
+      "venue": "A\u00efshti Foundation",
+      "city": "Beirut"
+    },
+    {
+      "year": 2015,
+      "title": "Greater New York",
+      "venue": "MoMA PS1",
+      "city": "Long Island City, New York"
+    },
+    {
+      "year": 2014,
+      "title": "Collection exhibition",
+      "venue": "Baltimore Museum of Art",
+      "city": "Baltimore"
+    },
+    {
+      "year": 2013,
+      "title": "Trust (A Mi Izquierda)",
+      "venue": "Balice Hertling",
+      "city": "Paris"
+    },
+    {
+      "year": 2012,
+      "title": "People have the power",
+      "venue": "Galleria Zero",
+      "city": "Milan"
     }
   ],
   "solo_rotator": [
