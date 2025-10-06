@@ -1,0 +1,32 @@
+{
+  "solo": [
+    {
+      "year": 2025,
+      "title": "Title of Solo Exhibition",
+      "venue": "Greene Naftali",
+      "city": "New York"
+    },
+    {
+      "year": 2023,
+      "title": "Another Solo",
+      "venue": "Mister Fahrenheit",
+      "city": "New York"
+    }
+  ],
+  "group": [
+    {
+      "year": 2024,
+      "title": "Group Show Title",
+      "venue": "Institution",
+      "city": "City"
+    }
+  ],
+  "solo_rotator": [
+    "images/exhibitions/solo-01.jpg",
+    "images/exhibitions/solo-02.jpg"
+  ],
+  "group_rotator": [
+    "images/exhibitions/group-01.jpg",
+    "images/exhibitions/group-02.jpg"
+  ]
+}

@@ -1,0 +1,82 @@
+local_backend: true
+backend:
+  name: github
+  repo: your-github-username/your-repo-name   # ← set this
+  branch: main
+  base_url: https://api.github.com
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "bio"
+    label: "Bio"
+    files:
+      - name: "bio"
+        label: "Artist Bio"
+        file: "data/bio.md"
+        fields:
+          - {label: "Body", name: "body", widget: "markdown"}
+
+  - name: "exhibitions"
+    label: "Exhibitions"
+    files:
+      - name: "exhibitions"
+        label: "Exhibitions Data"
+        file: "data/exhibitions.json"
+        fields:
+          - label: "Solo Exhibitions"
+            name: "solo"
+            widget: "list"
+            fields:
+              - {label: "Year", name: "year", widget: "number"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Venue", name: "venue", widget: "string"}
+              - {label: "City", name: "city", widget: "string", required: false}
+          - label: "Group Exhibitions"
+            name: "group"
+            widget: "list"
+            fields:
+              - {label: "Year", name: "year", widget: "number"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Venue", name: "venue", widget: "string"}
+              - {label: "City", name: "city", widget: "string", required: false}
+          - label: "Solo Rotator Images"
+            name: "solo_rotator"
+            widget: "list"
+            field: {label: "Image", name: "image", widget: "image"}
+          - label: "Group Rotator Images"
+            name: "group_rotator"
+            widget: "list"
+            field: {label: "Image", name: "image", widget: "image"}
+
+  - name: "publications"
+    label: "Publications"
+    files:
+      - name: "publications"
+        label: "Publications List"
+        file: "data/publications.json"
+        fields:
+          - label: "Items"
+            name: "items"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Publisher", name: "publisher", widget: "string"}
+              - {label: "Year", name: "year", widget: "number", required: false}
+
+  - name: "press"
+    label: "Press / Writing"
+    files:
+      - name: "press"
+        label: "Press Items"
+        file: "data/press.json"
+        fields:
+          - label: "Items"
+            name: "items"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Publication", name: "publication", widget: "string", required: false}
+              - {label: "Date", name: "date", widget: "string", required: false}
+              - {label: "Link", name: "link", widget: "string", required: false}
